@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+## Currency Converter (Next.js)
 
-## Getting Started
+A simple and fast currency converter built with Next.js (App Router) and Tailwind CSS. It uses the free Frankfurter API for live exchange rates, supports swapping currencies, and shows the computed result instantly.
 
-First, run the development server:
+![App preview](./photo.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### Features
+- **Live rates**: Powered by the free `https://api.frankfurter.app` API
+- **Instant conversion**: Converts as you type
+- **Swap**: One-click swap between from/to currencies
+- **Responsive UI**: Tailwind-based, works on mobile and desktop
+- **Quick link to source**: Floating GitHub button
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Getting started
+1. Clone the repository
+   - `git clone https://github.com/ibrahim8ismael/currency-change-api`
+2. Install dependencies
+   - `npm install`
+3. Start the dev server
+   - `npm run dev`
+4. Open in your browser
+   - `http://localhost:3000`
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+No API keys needed. The app fetches rates from Frankfurter directly from the browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### How to use
+- Enter an amount
+- Select the "From" and "To" currencies
+- Use the swap button to flip them
+- Read the live rate and converted amount below the form
 
-## Learn More
+### Tech stack
+- Next.js 14 (App Router)
+- Tailwind CSS
+- Frankfurter API for exchange rates
 
-To learn more about Next.js, take a look at the following resources:
+### Notes
+- The free Frankfurter API has standard reliability and latency for public services; if you experience rate limiting, wait a moment and try again.
+- You can update the GitHub link for the floating button in `src/app/page.js` (`GITHUB_URL`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
